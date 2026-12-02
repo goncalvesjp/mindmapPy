@@ -17,6 +17,8 @@ htmlcov/
 # Empaquetage (PyInstaller)
 build/
 dist/
+core/icons_/
+core/model_/
 
 # IDE et éditeurs
 .idea/
