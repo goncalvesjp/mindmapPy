@@ -14,7 +14,7 @@ make ui      # régénère gui/ui_*.py depuis ui/*.ui (pyuic6)
 make test    # pytest, Qt offscreen
 make run     # lance l'app (arg optionnel : .venv/bin/python main.py carte.mmp)
 make macos   # dist/macos/MindMapPy.app ; make dist-macos : + zip
-make linux   # exécutable amd64 via `container` ; make dist : macOS + Linux
+make linux-oci   # exécutable amd64 via `container` (natif sous Linux : make linux) ; make dist : macOS + Linux
 ```
 
 Les cibles dépendent de `venv`, qui réinstalle les dépendances à chaque appel. Pour aller vite :

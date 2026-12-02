@@ -83,12 +83,12 @@ make test   # or: QT_QPA_PLATFORM=offscreen .venv/bin/python -m pytest
 make ui           # regenerates gui/ui_*.py from ui/*.ui
 make macos        # dist/macos/MindMapPy.app
 make dist-macos   # + archive dist/MindMapPy-macos-<version>.zip
-make linux        # Linux amd64 executable via the `container` tool (dist/linux/mindmap-py)
+make linux-oci    # Linux amd64 executable via the `container` tool (dist/linux/mindmap-py)
 make dist         # both archives
 ```
 
-`VERSION` must match `core/__init__.py` (a test checks it). `make linux` needs Apple's
-[`container`](https://github.com/apple/container) tool; on a Linux machine use `make linux-native`.
+`VERSION` must match `core/__init__.py` (a test checks it). `make linux-oci` needs Apple's
+[`container`](https://github.com/apple/container) tool; on a Linux machine use `make linux` (native build).
 
 ## Known limitations
 
